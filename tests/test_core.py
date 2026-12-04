@@ -111,3 +111,7 @@ def test_cli_init_config_creates_usable_private_config(tmp_path, monkeypatch):
     assert data["auth"]["require_pin"] is False
     assert not verify_pin("test-pin-1234", data["auth"])
     assert data["proxy"] == {"mode": "system"}
+    assert any(
+        service["id"] == "2sub" and service["url"] == "https://2sub.movie/"
+        for service in data["services"]
+    )
