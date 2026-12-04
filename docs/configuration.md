@@ -33,7 +33,7 @@ Firefox needs the language pack for `ru`; the [kiosk setup](kiosk.md) installs i
 
 ## Services and site view
 
-`services` lists tiles: `id`, `name`, HTTPS `url`, optional color and `view`. Defaults: VK Видео, КиноПоиск, Яндекс Музыка, YouTube, KION and Browser (`https://ya.ru/`).
+`services` lists tiles: `id`, `name`, HTTPS `url`, optional color and `view`. Defaults: VK Видео, КиноПоиск, Яндекс Музыка, YouTube, KION, 2SUB and Browser (`https://ya.ru/`).
 
 In **Поиск в браузере**, choose Яндекс, Google or DuckDuckGo and select **Сохранить**. The next Browser-tile open uses that provider. Without a saved choice, the tile uses its configured URL (Yandex by default); existing custom URLs remain unchanged. Choose **Текущий адрес из конфигурации** and save to restore that URL. The choice is unavailable without a `browser` service. It does not change Firefox Home, the media-center Home command or Firefox's search settings. Search-page availability and focus depend on the provider.
 
